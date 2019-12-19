@@ -59,10 +59,10 @@
 
 ## Лабораторная работа 6
 
-### ER-Диаграмма (диаграммы классов без атрибутов) для всех потоков
+### [ER-Диаграмма для всех потоков](https://github.com/ChistyakovaE/ChistyakovaE.github.io/blob/master/vkr/потоки.txt)
 
-### ER-Диаграмма (диаграммы классов без атрибутов) для всех ролей
+![blah](https://github.com/ChistyakovaE/ChistyakovaE.github.io/blob/master/vkr/потоки.JPG)
 
-### ER-Диаграмма (диаграммы классов без атрибутов) для всех модулей
+### [ER-Диаграмма для всех ролей](https://github.com/ChistyakovaE/ChistyakovaE.github.io/blob/master/vkr/роли.txt)
 
-### Расчеты:
+![blah](https://github.com/ChistyakovaE/ChistyakovaE.github.io/blob/master/vkr/роли.JPG)
