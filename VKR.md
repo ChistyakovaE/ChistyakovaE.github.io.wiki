@@ -14,7 +14,55 @@
 
 А4 Выдать электронный талон (относится к внешней среде; обеспечивает заполнение электронной, медицинской карты)
 
-**Роль:** глав.врач диетологической клиники.
+**Точка зрения:** глав.врач диетологической клиники.
 
 **Цель моделирования:** определение автоматизируемых функций.
-Роль 
+
+## Лабораторная работа 4
+
+Контекстная диаграмма А0 "Система записи к диетологу":
+
+![blah](https://github.com/ChistyakovaE/ChistyakovaE.github.io/blob/master/vkr/a0.JPG)
+
+Декомпозиция блока А0:
+
+![blah](https://github.com/ChistyakovaE/ChistyakovaE.github.io/blob/master/vkr/a1-a4.JPG)
+
+Декомпозиция блока А1 "Аутентифицировать пациента":
+
+![blah](https://github.com/ChistyakovaE/ChistyakovaE.github.io/blob/master/vkr/a11-a13.JPG)
+
+Декомпозиция блока А2 "Выбрать диетолога":
+
+![blah](https://github.com/ChistyakovaE/ChistyakovaE.github.io/blob/master/vkr/a21-a23.JPG)
+
+[Диаграмма в формате .rsf](https://github.com/ChistyakovaE/ChistyakovaE.github.io/blob/master/vkr/diagrfin.rsf)
+
+## Лабораторная работа 5
+
+Определение основных средств автоматизации.
+* Определение конфигурации технических средств - сервер, мобильное устройство.
+* Определение конфигурации программных средств - многоуровневая.
+* Определение допустимых видов хранилищ и их размещения - база данных на сервере, оперативная память устройства.
+
+Декомпозиция блока А11 "Провести авторизацию пользователя": 
+
+![blah](https://github.com/ChistyakovaE/ChistyakovaE.github.io/blob/master/vkr/dfda11.JPG)
+
+Декомпозиция блока А12 "Провести регистрацию пациента": 
+
+![blah](https://github.com/ChistyakovaE/ChistyakovaE.github.io/blob/master/vkr/dfda12.JPG)
+
+Декомпозиция блока А4 "Выдать электронный талон": 
+
+![blah](https://github.com/ChistyakovaE/ChistyakovaE.github.io/blob/master/vkr/dfda4.JPG)
+
+## Лабораторная работа 6
+
+### ER-Диаграмма (диаграммы классов без атрибутов) для всех потоков
+
+### ER-Диаграмма (диаграммы классов без атрибутов) для всех ролей
+
+### ER-Диаграмма (диаграммы классов без атрибутов) для всех модулей
+
+### Расчеты:
