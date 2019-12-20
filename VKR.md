@@ -65,6 +65,8 @@
 
 ### [ER-Диаграмма для всех ролей](https://github.com/ChistyakovaE/ChistyakovaE.github.io/blob/master/vkr/роли.txt)
 
-![blah](https://github.com/ChistyakovaE/ChistyakovaE.github.io/blob/master/vkr/роли.JPG)
+![blah](https://github.com/ChistyakovaE/ChistyakovaE.github.io/blob/master/vkr/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA.JPG)
 
-### ER-Диаграмма для всех модулей
+### [ER-Диаграмма для всех модулей](https://github.com/ChistyakovaE/ChistyakovaE.github.io/blob/master/vkr/txt)
+
+![blah](https://github.com/ChistyakovaE/ChistyakovaE.github.io/blob/master/vkr/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA2.JPG)
